@@ -1,0 +1,48 @@
+### Register a new user
+POST http://127.0.0.1:8000/api/auth/signup/
+Content-Type: application/json
+
+{
+    "email": "soham@gmail.com",
+    "password": "sg123456"
+}
+
+### Login with token cookies
+POST http://127.0.0.1:8000/api/auth/login/
+Content-Type: application/json
+
+{
+    "email": "soham@gmail.com",
+    "password": "sg123456"
+}
+
+### Refresh token (uses cookies)
+POST http://127.0.0.1:8000/api/auth/token-refresh/
+Content-Type: application/json
+
+### Check authentication status
+POST http://127.0.0.1:8000/api/auth/isauthenticated/
+Content-Type: application/json
+
+### Get user profile
+GET http://127.0.0.1:8000/api/profiles/
+Content-Type: application/json
+
+### user profile detail
+GET http://127.0.0.1:8000/api/profiles/67327d6d-b78f-4e5b-b994-f32754866cd3/
+
+### Update user profile
+PATCH http://127.0.0.1:8000/api/profiles/088c0a2e-f98e-4b0a-a7e8-2c869b294df5/
+Content-Type: application/json
+
+{
+    "first_name": "Soham",
+    "last_name": "Ghosh",
+    "address": "Kolkata, India"
+}
+
+### Logout (clears cookies)
+POST http://127.0.0.1:8000/api/auth/logout/
+Content-Type: application/json
+
+
